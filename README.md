@@ -29,6 +29,7 @@ Its development prioritizes clinical safety, privacy, regulatory consistency, hu
 
 ## See the prototype workflow
 
+- [Watch the 65-second PET-CT walkthrough](docs/AuditIA_Demo_PET-CT_Identidade_Mirella.mp4) (MP4, Portuguese): an illustrative reconstruction of the same synthetic case before and after a supporting report is added.
 - [Walk through a synthetic PET-CT request](docs/synthetic-walkthrough.md): see how a missing report leads to a rules-based draft request for additional documentation, not a denial. The scenario is illustrative, not a private case or a model transcript.
 - [See the architecture and implementation status](docs/architecture.md): separate explicit checks, generative support and human review, and distinguish implemented, simulated and planned components.
 - [Review evidence from an initial synthetic run](docs/evaluation-evidence.md): see what was recorded, the denominator and what the run does not establish.
