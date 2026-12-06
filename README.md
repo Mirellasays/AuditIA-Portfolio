@@ -27,11 +27,11 @@ Its development prioritizes clinical safety, privacy, regulatory consistency, hu
 
 **Designed and led by Mirella Batista Cruz, MD — Physician, Medical Auditor and Product Owner.**
 
-## Conceptual architecture
+## See the prototype workflow
 
-Simulated healthcare-system integration → document analysis → clinical and regulatory decision support → physician review.
-
-Governance, privacy, evidence traceability and safety evaluation are cross-cutting design priorities. This overview describes the intended workflow, not a production architecture or independently validated security controls.
+- [Walk through a synthetic PET-CT request](docs/synthetic-walkthrough.md): follow a missing-document alert, a preliminary draft and physician review. The scenario is illustrative, not a private case or a model transcript.
+- [See the architecture and implementation status](docs/architecture.md): separate explicit checks, generative support and human review, and distinguish implemented, simulated and planned components.
+- [Review evidence from an initial synthetic run](docs/evaluation-evidence.md): see what was recorded, the denominator and what the run does not establish.
 
 ## Observability and governance
 
