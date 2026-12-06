@@ -29,7 +29,7 @@ Its development prioritizes clinical safety, privacy, regulatory consistency, hu
 
 ## See the prototype workflow
 
-- [Walk through a synthetic PET-CT request](docs/synthetic-walkthrough.md): follow a missing-document alert, a preliminary draft and physician review. The scenario is illustrative, not a private case or a model transcript.
+- [Walk through a synthetic PET-CT request](docs/synthetic-walkthrough.md): see how a missing report leads to a rules-based draft request for additional documentation, not a denial. The scenario is illustrative, not a private case or a model transcript.
 - [See the architecture and implementation status](docs/architecture.md): separate explicit checks, generative support and human review, and distinguish implemented, simulated and planned components.
 - [Review evidence from an initial synthetic run](docs/evaluation-evidence.md): see what was recorded, the denominator and what the run does not establish.
 
