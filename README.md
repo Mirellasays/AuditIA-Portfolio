@@ -1,10 +1,41 @@
-# AuditIA Portfolio
+# AuditIA
 
-**Clinical AI Evaluation for Medical Auditing**
+**Clinical AI for Medical Auditing, Regulatory Intelligence and AI Governance in Healthcare**
 
-AuditIA is an independent portfolio project by **Mirella Batista Cruz, MD**, focused on evaluating generative AI in high-stakes medical-auditing workflows.
+AuditIA is a physician-led Clinical AI decision-support project designed to address the complexity of medical auditing within the Brazilian supplementary healthcare system.
 
-> **Status:** Development and exploratory evaluation. AuditIA is not a clinically validated medical device and is not intended for autonomous coverage or patient-care decisions.
+The project combines clinical document analysis, regulatory intelligence, evidence traceability, and human oversight to support structured, transparent, and accountable medical-auditing workflows.
+
+Its core principle is that artificial intelligence should strengthen medical judgment, not replace it.
+
+## Core capabilities
+
+- Clinical document analysis
+- Regulatory intelligence and evidence-based assessment, including correlation of TUSS, ANS coverage lists (Rol) and utilization guidelines (DUT)
+- Structured medical-auditing decision support
+- Identification of missing or insufficient clinical evidence
+- Evidence traceability and physician review
+- Clinical AI evaluation and safety-oriented governance
+
+## Development status
+
+AuditIA is currently under development as a demonstrative MVP using synthetic data, simulated healthcare-system integration, and generative AI.
+
+The project is not clinically validated for production deployment and does not autonomously authorize or deny healthcare procedures.
+
+Its development prioritizes clinical safety, privacy, regulatory consistency, human accountability, and continuous evaluation.
+
+**Designed and led by Mirella Batista Cruz, MD — Physician, Medical Auditor and Product Owner.**
+
+## Conceptual architecture
+
+Simulated healthcare-system integration → document analysis → clinical and regulatory decision support → physician review.
+
+Governance, privacy, evidence traceability and safety evaluation are cross-cutting design priorities. This overview describes the intended workflow, not a production architecture or independently validated security controls.
+
+## Observability and governance
+
+Execution history and medical review are part of the prototype's documented approach to traceability. Continuous technical monitoring, clinical performance metrics and formal risk assessment are development priorities; their implementation and effectiveness are not established by this portfolio.
 
 ## Purpose
 
@@ -31,6 +62,12 @@ The public portfolio describes evaluation categories without disclosing the comp
 ## Design principles
 
 **Evidence over inference · Traceability over fluency · Uncertainty over false certainty · Human accountability over automation**
+
+## Documentation
+
+- [Clinical AI Evaluation Framework](docs/evaluation-framework.md)
+- [Safety & Governance](docs/safety-governance.md)
+- [Synthetic Safety Test Catalogue](tests/synthetic-test-cases.md)
 
 ## Public vs. private boundary
 
